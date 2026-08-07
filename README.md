@@ -1,33 +1,24 @@
-# agent-skills-cn 🐉
+# agent-skills-cn
 
-> AI Agent 技能合集，专为中文开发者设计。
+> AI Agent skills for Chinese developers.
 
-## 📦 Skills
+## Skills
 
-| Skill | 一句话 | 对标 |
-|---|---|---|
-| [token-frugal](token-frugal.md) 🪨 | 少用 token 多说事 | caveman ～96K⭐ |
-| [security-first](security-first.md) 🔒 | 默认安全的代码 | 安全合规刚需 |
-| [lazy-dev](lazy-dev.md) 😴 | 偷懒但高效 | ponytail ～97K⭐ |
-| [chinese-stack](chinese-stack.md) 🐉 | 更懂中国技术栈 | 差异化优势 |
+| File | What |
+|---|---|
+| [token-frugal.md](token-frugal.md) | Cut tokens. Keep answers tight. |
+| [security-first.md](security-first.md) | Secure by default. No exceptions. |
+| [lazy-dev.md](lazy-dev.md) | Write less. Ship more. |
+| [chinese-stack.md](chinese-stack.md) | Know the Chinese tech ecosystem. |
 
-## 🔧 用法
-
-将对应的 `.md` 文件放到你的 AI 项目根目录：
+## Usage
 
 ```bash
-cp token-frugal.md /path/to/your/project/
+cp token-frugal.md /path/to/project/
 ```
 
-或直接引用内容到 `CLAUDE.md` / `SKILL.md` 中。
+Or embed into `CLAUDE.md` / `SKILL.md` / `.cursorrules`.
 
-## 📋 兼容
-
-- Claude Code → `CLAUDE.md`
-- Cursor → `.cursorrules`
-- CodeWhale → `SKILL.md`
-- Codex → inline prompt
-
-## 📜 License
+## License
 
 MIT
